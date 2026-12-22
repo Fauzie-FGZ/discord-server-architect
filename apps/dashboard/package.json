@@ -1,0 +1,4 @@
+{"name":"dashboard","version":"0.1.0","private":true,
+"scripts":{"dev":"next dev","build":"next build"},
+"dependencies":{"@dsa/shared":"workspace:*","next":"^15","react":"^19","react-dom":"^19"},
+"devDependencies":{"tailwindcss":"^4","@tailwindcss/postcss":"^4","typescript":"^5","@types/react":"^19","@types/node":"^22"}}
